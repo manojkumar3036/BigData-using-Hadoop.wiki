@@ -122,12 +122,13 @@ export JAVA_HOME=<value for JAVA_HOME variable>
 > hdfs namenode -format
 
 ## Now start the services
-> 
+```JAVA
 Namenode			hadoop-daemon.sh start namenode
 Datanode			hadoop-daemon.sh start datanode
 Resourcemanager		        yarn-daemon.sh start resourcemanager
 Nodemanager			yarn-daemon.sh start nodemanager
 Job History Server	        mr-jobhistory-daemon.sh start historyserver
+```
 
 ## Check the version of Hadoop
 > hadoop version or hadoop -version
