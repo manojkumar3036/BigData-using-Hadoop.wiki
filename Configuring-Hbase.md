@@ -5,12 +5,14 @@
 * Now untar the .gz file by typing the command in linux: `tar -xzvf hbase-1.2.6-bin.tar.gz`
 * Rename the file to hbase
 * Below are the commands
-
+`
 > cd hbase/conf   
-> sudo nano hbase-env.sh   
+> sudo nano hbase-env.sh 
+`  
 and add the following:
-shell script export JAVA_HOME=/path of your JAVA   
-> sudo nano hbase-site.xml   
+shell script 
+`export JAVA_HOME=/path of your JAVA   
+> sudo nano hbase-site.xml`   
 and add the following inside the    
 `
 > <configuration>      
