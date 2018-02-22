@@ -10,9 +10,9 @@
 and add the following:
 shell script 
 `export JAVA_HOME=/path of your JAVA   
-sudo nano hbase-site.xml`      
+sudo nano hbase-site.xml      
 and add the following inside the    
-`
+
 > <configuration>      
 > <property>     
 > <name>hbase.rootdir</name>     
