@@ -25,9 +25,9 @@ and add the following inside the
 > </configuration>    
 `
 
-> cd ..
-> cd bin
-> ./start-hbase.sh
+> cd ..   
+> cd bin   
+> ./start-hbase.sh   
 > hbase shell
 
 By default port for accessing the hbase in the browser: http://localhost:16010/master-status
