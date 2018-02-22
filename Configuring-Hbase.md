@@ -31,3 +31,9 @@ and add the following inside the
 > hbase shell
 
 By default port for accessing the hbase in the browser: http://localhost:16010/master-status
+
+
+# Error while executing the ./start-hbase.sh
+
+
+
